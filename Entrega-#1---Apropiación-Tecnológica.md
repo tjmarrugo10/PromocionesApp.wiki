@@ -1,0 +1,2 @@
+URL de Heroku con la aplicación funcionando [https://quiet-peak-80751.herokuapp.com/polls/](https://quiet-peak-80751.herokuapp.com/polls/)
+URL del repositorio público de GIT con el código fuente [https://github.com/Cristian2554/PromocionesApp](https://github.com/Cristian2554/PromocionesApp)
